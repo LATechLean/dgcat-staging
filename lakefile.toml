@@ -1,0 +1,18 @@
+name = "DgCatStaging"
+defaultTargets = ["DgCatStaging"]
+
+# Staging only. Deliberately NOT the development checkout: nothing here is
+# submitted to mathlib. See README.md.
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/farmanb/mathlib4.git"
+rev = "dgcat"  # integration branch of the PI's fork; PR branches merge here
+
+[[lean_lib]]
+name = "DgCatStaging"
